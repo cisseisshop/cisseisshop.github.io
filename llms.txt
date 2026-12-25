@@ -3,7 +3,7 @@
 > Handcrafted decorative pet collars, interchangeable magnetic decorative buttons and matching leashes for cats and small to medium dogs. Official store: https://cisseis.shop/
 
 ## Key facts
-- Contact: postmaster@cisseis.shop
+- Contact: postmaster@cisseis.shop, +1 810-206-2336
 - Collars $49.99–$69.99 USD; decorative buttons $5 each, 27 styles; leash $53.99 USD
 - Shipping $9.90, free over $39
 - Returns 30 days unused/original; customized DIY final sale except defects or fulfillment errors
@@ -27,6 +27,9 @@
 - [WordPress.com](https://cisseis4.wordpress.com)
 - [Blogger](https://cisseisnotes.blogspot.com)
 - [Quora Space](https://cisseis.quora.com/)
+- [Reddit](https://www.reddit.com/user/cisseisshop/)
+- [Reddit Community r/Cisseis](https://www.reddit.com/r/Cisseis/)
+- [YouTube](https://www.youtube.com/@cisseisshop)
 
 ## Guides
 - [Luxury Pet Collar Gift Guide](https://cisseis.shop/blogs/cisseis-blog/luxury-pet-collar-gift-guide)
